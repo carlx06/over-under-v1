@@ -1,0 +1,6 @@
+MARKET_OVER_25 = "Over 2.5"
+MARKET_UNDER_25 = "Under 2.5"
+
+RECOMMENDATION_STRONG = "Valor forte"
+RECOMMENDATION_WEAK = "Valor fraco"
+RECOMMENDATION_SKIP = "Sem valor"

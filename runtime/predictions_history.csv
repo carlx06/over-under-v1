@@ -1,0 +1,4 @@
+date,league,match,expected_total_goals,prob_over_25_pct,prob_under_25_pct,over_25_odds,under_25_odds,over_25_edge_pct,under_25_edge_pct,over_25_recommendation,under_25_recommendation
+2026-04-16,Premier League,Arsenal x Brighton,3.04,58.65%,41.35%,1.92,1.92,6.57%,-10.73%,Valor fraco,Sem valor
+2026-04-16,La Liga,Real Sociedad x Villarreal,2.9,55.38%,44.62%,2.08,1.78,7.30%,-11.56%,Valor fraco,Sem valor
+2026-04-16,Serie A,Atalanta x Torino,2.8,53.16%,46.84%,2.0,1.84,3.16%,-7.50%,Sem valor,Sem valor
